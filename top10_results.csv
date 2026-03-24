@@ -1,0 +1,11 @@
+rank,frame,player_id,similarity
+1,200,Player_Left,1.0
+2,198,Player_Left,0.9956
+3,202,Player_Left,0.9933
+4,184,Player_Left,0.9851
+5,190,Player_Left,0.982
+6,201,Player_Left,0.9805
+7,189,Player_Left,0.9754
+8,182,Player_Left,0.9749
+9,40,Player_Left,0.974
+10,186,Player_Left,0.9716
